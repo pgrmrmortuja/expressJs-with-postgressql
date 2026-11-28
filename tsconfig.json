@@ -58,6 +58,8 @@
   //npm install pg
   //npm i -D @types/pg
   //npm i bcryptjs
+  //npm i jsonwebtoken
+  //npm i @types/jsonwebtoken
 
   //Script:
   //"dev": "tsx watch ./src/server.ts",
