@@ -25,7 +25,6 @@ const createUserIntoDB = async (payload: IUser) => {
     const { name, email, age, password } = payload;
 
     const hashPassword = await bcrypt.hash(password, 10);
-    console.log(hashPassword);
 
     const result = await pool.query(`
             INSERT INTO users (name, email, age, password) VALUES ($1, $2, $3, $4) RETURNING *
@@ -38,7 +37,7 @@ const createUserIntoDB = async (payload: IUser) => {
 
 //update user
 const updateUserFromDB = async (payload: IUser, id: string) => {
-    const { name, age, password, is_Active } = payload;
+    const { name, age, password, is_active } = payload;
 
     const result = await pool.query(`
             UPDATE users
@@ -50,7 +49,7 @@ const updateUserFromDB = async (payload: IUser, id: string) => {
             updated_at = NOW()
 
             WHERE id=$5 RETURNING *
-            `, [name ?? null, age ?? null, password ?? null, is_Active ?? null, id])
+            `, [name ?? null, age ?? null, password ?? null, is_active ?? null, id])
 
     return result;
 }

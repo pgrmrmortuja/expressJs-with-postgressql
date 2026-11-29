@@ -1,0 +1,6 @@
+
+Method: GET, Url: /, Time: 1795966033910
+
+Method: GET, Url: /favicon.ico, Time: 1795966035307
+
+Method: GET, Url: /api/v1/users, Time: 1795966085496
