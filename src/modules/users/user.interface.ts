@@ -4,5 +4,5 @@ export interface IUser {
     password: string;
     age?: number | null;
     is_active: boolean;
-    role: string;
+    role?: string;
 }

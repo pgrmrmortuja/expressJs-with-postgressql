@@ -80,3 +80,15 @@ Method: GET, Url: /api/v1/users, Time: 1796053911419
 Method: GET, Url: /api/v1/users, Time: 1796053948939
 
 Method: GET, Url: /api/v1/users, Time: 1796053961903
+
+Method: POST, Url: /api/v1/auth/login, Time: 1796059069384
+
+Method: GET, Url: /api/v1/users, Time: 1796059119076
+
+Method: POST, Url: /api/v1/auth/login, Time: 1796059153442
+
+Method: GET, Url: /api/v1/users, Time: 1796059179500
+
+Method: GET, Url: /api/v1/users, Time: 1796059264054
+
+Method: GET, Url: /api/v1/users, Time: 1796059287733
