@@ -1,11 +1,12 @@
 import { Router } from "express";
 import { userController } from "./user.controller";
+import auth from "../../middleware/auth";
 
 //route = sub router, app = main router
 const route = Router();
 
 //get all user
-route.get("/", userController.getAllUsers);
+route.get("/", auth, userController.getAllUsers);
 
 //get single user
 route.get("/:id", userController.getSingleUser);
