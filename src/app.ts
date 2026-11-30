@@ -3,11 +3,20 @@ import { userRoute } from "./modules/users/user.route";
 import { profileRoute } from "./modules/profile/profile.route";
 import { authRoute } from "./modules/auth/auth.route";
 import logger from "./middleware/logger";
-
+import globalErrorHandler from "./middleware/globalErrorHandler";
+import cors from "cors";
+import config from "./config";
 
 const app: Application = express();
 
+const corsOptions = {
+    origin:[`${config.client_url}`],
+    optionsSuccessStatus: 200
+}
+
 //Middleware
+app.use(cors(corsOptions));
+
 app.use(express.json());
 app.use(express.text());
 app.use(express.urlencoded({ extended: true }));
@@ -40,5 +49,8 @@ app.get("/", async (req: Request, res: Response) => {
         author: "pgrmrmortuja"
     })
 })
+
+//Global error handler
+app.use(globalErrorHandler);
 
 export default app

@@ -60,6 +60,8 @@
   //npm i bcryptjs
   //npm i jsonwebtoken
   //npm i @types/jsonwebtoken
+  //npm i cors
+  //npm i @types/cors
 
   //Script:
   //"dev": "tsx watch ./src/server.ts",
