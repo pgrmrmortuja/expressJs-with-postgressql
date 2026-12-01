@@ -98,3 +98,11 @@ Method: GET, Url: /api/v1/users, Time: 1796060801048
 Method: GET, Url: /api/v1/users, Time: 1796061634694
 
 Method: POST, Url: /api/v1/auth/login, Time: 1796130543006
+
+Method: POST, Url: /api/v1/auth/refresh-token, Time: 1796135401706
+
+Method: POST, Url: /api/v1/auth/login, Time: 1796135419715
+
+Method: POST, Url: /api/v1/auth/refresh-token, Time: 1796135562977
+
+Method: POST, Url: /api/v1/auth/refresh-token, Time: 1796135646447

@@ -62,6 +62,8 @@
   //npm i @types/jsonwebtoken
   //npm i cors
   //npm i @types/cors
+  //npm i cookie-parser
+  //npm i @types/cookie-parser
 
   //Script:
   //"dev": "tsx watch ./src/server.ts",
