@@ -39,9 +39,11 @@ const loginUserIntoDB = async (payload: IAuth) => {
 
     delete user.rows[0].password;
 
-    const accessToken = jwt.sign(jwtPayload, `${config.secret_key}`, {expiresIn: "15d"});
+    const accessToken = jwt.sign(jwtPayload, `${config.secret_key}`, {expiresIn: "1h"});
+    
+    const refreshToken = jwt.sign(jwtPayload, `${config.client_url}`, {expiresIn: "10d"});
 
-    return {accessToken, user: user.rows[0]};
+    return {accessToken, refreshToken, user: user.rows[0]};
 
 }
 
