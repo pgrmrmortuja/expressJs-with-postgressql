@@ -96,3 +96,5 @@ Method: GET, Url: /api/v1/users, Time: 1796059287733
 Method: GET, Url: /api/v1/users, Time: 1796060801048
 
 Method: GET, Url: /api/v1/users, Time: 1796061634694
+
+Method: POST, Url: /api/v1/auth/login, Time: 1796130543006
