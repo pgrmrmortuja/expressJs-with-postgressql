@@ -1,10 +1,6 @@
 import type { Request, Response } from "express";
 import { profileService } from "./profile.service";
-
-//get all profile
-
-
-//get single profile
+import sendResponse from "../../utils/sendResponse";
 
 
 //create profile
@@ -13,28 +9,24 @@ const createProfile = async (req: Request, res: Response) => {
 
         const result = await profileService.createProfileIntoDB(req.body);
 
-        res.status(201).json({
+        sendResponse(res, {
+            statusCode: 201,
             success: true,
             message: "profile created successfully!",
             data: result.rows
-        });
+        })
     } catch (error: any) {
-        res.status(500).json({
+        sendResponse(res, {
+            statusCode: 500,
             success: false,
             message: error?.message,
             error: error
-        });
+        })
     }
 }
-
-//update profile
-
-
-//delete profile
-
 
 export const profileController = {
 
     createProfile
-   
+
 }

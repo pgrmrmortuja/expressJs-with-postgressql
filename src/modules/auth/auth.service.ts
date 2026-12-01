@@ -4,6 +4,7 @@ import type { IAuth } from "./auth.interface";
 import jwt, { type JwtPayload } from "jsonwebtoken";
 import config from "../../config";
 
+//login user
 const loginUserIntoDB = async (payload: IAuth) => {
 
     //check if the user exists
@@ -47,6 +48,7 @@ const loginUserIntoDB = async (payload: IAuth) => {
 
 }
 
+//re generate token
 const generateAccessToken = async (token: string) => {
     //check is the token exists
     if (!token) {
