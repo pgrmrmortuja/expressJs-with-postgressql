@@ -31,8 +31,8 @@ const createUserIntoDB = async (payload: IUser) => {
         ` , [name, email, age, hashPassword, role]);
         
     delete result.rows[0].password;
-
-    return result;
+    
+    return {result};
 }
 
 //update user
