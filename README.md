@@ -2,7 +2,7 @@
 
 A backend for an event and ticket booking platform. Organizers create events with a fixed number of seats, and attendees book tickets. Seat counts stay correct even when many people book at the same time.
 
-**Live URL:** _to be added after deployment_
+**Live URL:** _to be added after_
 
 ---
 
