@@ -10,8 +10,8 @@ A backend for an event and ticket booking platform. Organizers create events wit
 
 | Technology | Purpose |
 | :--- | :--- |
-| Node.js 22.x (LTS) | Runtime |
-| TypeScript (strict mode) | Language |
+| Node.js 22.x or 24.x (LTS) | Runtime |
+| TypeScript (strict ) | Language |
 | Express 5 | Web framework |
 | PostgreSQL (Neon) | Database |
 | `pg` (`Pool`) | Database driver, raw parameterized SQL |
